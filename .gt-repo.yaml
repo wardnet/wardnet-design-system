@@ -15,7 +15,7 @@
 # this file stops tracking gt, which is why sync removes the ones that merely
 # restate it. Run 'gt repo config' to see the resolved spec, defaults included.
 
-gt_version: 1.3.0
+gt_version: 5.2.0
 dependabot:
   - ecosystem: github-actions
     directory: /
@@ -26,8 +26,14 @@ dependabot:
       with a SINGLE yarn.lock at the root, so this must stay one entry at the
       workspace ROOT. Per-package entries would edit only those manifests,
       leave yarn.lock stale, and fail every `yarn install --immutable`.
-bulwark:
+dependabot_auto_merge:
+  enabled: true
+gt_bot_app:
+  client_id: Iv23liDpSHJ19WScANhT
+  id: 4937364
+lydite:
   coverage: false
+  exempt_dependency_bumps: false
 pipeline:
   ci:
     stages:
