@@ -1,0 +1,7 @@
+components:
+  # No package has a test suite, and lydite needs one component with a command
+  # to run, so the workspace's type-check stands in.
+  - name: design-system
+    dir: .
+    command: ["yarn", "type-check"]
+    lang: typescript
