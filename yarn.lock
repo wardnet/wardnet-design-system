@@ -740,10 +740,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/jetbrains-mono@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource-variable/jetbrains-mono@npm:5.3.0"
-  checksum: 10c0/ba983321b530a56696b12390a377c79a962376a33359eeda37c9a2141450802e0b630e6c232d90aab0281179e623d01c77d1bc8059ce595fe865fbc6d6022ffb
+"@fontsource-variable/jetbrains-mono@npm:^5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource-variable/jetbrains-mono@npm:5.3.1"
+  checksum: 10c0/e313eeae23b6d27a61305ed928c425e2d359517f73c2d2a8e391accc6d26b9a8ea29bdec69bebe1157ba7eba52e94bb71aac8f7dce620cde3eba059177a85bec
   languageName: node
   linkType: hard
 
@@ -3722,7 +3722,7 @@ __metadata:
   resolution: "@wardnet/styles@workspace:packages/styles"
   dependencies:
     "@fontsource-variable/inter-tight": "npm:^5.3.0"
-    "@fontsource-variable/jetbrains-mono": "npm:^5.3.0"
+    "@fontsource-variable/jetbrains-mono": "npm:^5.3.1"
     prettier: "npm:3.9.6"
     typescript: "npm:6.0.3"
   languageName: unknown
