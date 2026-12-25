@@ -1,5 +1,7 @@
 # Wardnet Admin UI — Design Guidelines
 
+> [DESIGN.md](../DESIGN.md) and the shipped tokens decide how things look; this document holds for behaviour and wording.
+
 > Single source of truth for the visual design and interaction patterns of the Wardnet admin UI. Both humans and AI coding agents should treat this as authoritative when building or refactoring UI. When the existing codebase conflicts with this document, the document wins — file an issue and migrate.
 
 Version 1.1 · Last updated 2026-05-04

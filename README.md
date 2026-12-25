@@ -67,6 +67,8 @@ publishing is **tag-gated** (merging never publishes):
    (`@wardnet/ui@x.y.z`) trigger the `Release` workflow, which publishes to
    GitHub Packages.
 
-The Storybook is published to GitHub Pages on every push to `main`. Design
-decisions live in [`docs/`](docs); design-system→Claude Design sync config lives
+The Storybook is published to GitHub Pages on every push to `main`. The look is
+defined in [`DESIGN.md`](DESIGN.md), and design decisions, the
+[architecture](docs/ARCHITECTURE.md) and the [threat model](docs/THREAT_MODEL.md)
+live in [`docs/`](docs); design-system→Claude Design sync config lives
 in [`.design-sync/`](.design-sync).
